@@ -520,7 +520,7 @@ window.CORE_EXPERIMENTS = {
         "Accuracy (%)"
       ],
       "description": "Evaluate on 100 collected time-sensitive fake news samples, most covering events from 2025. This is the manuscript’s dedicated time-sensitive evaluation set.",
-      "source": "Table 4, time-sensitive subtable",
+      "source": "Table 4(d)",
       "decimals": 1
     },
     {
@@ -557,7 +557,7 @@ window.CORE_EXPERIMENTS = {
         ],
         [
           "CORE++",
-          62.0,
+          61.0,
           68.6,
           73.2,
           63.9
@@ -571,7 +571,7 @@ window.CORE_EXPERIMENTS = {
         "NewsCLIPpings"
       ],
       "description": "Prompt-only baselines receive conflict-oriented instructions without MBPT or CPT. The trained CORE models use 100 adaptation samples per benchmark.",
-      "source": "Table 4, prompting subtable",
+      "source": "Table 4(e)",
       "decimals": 1
     },
     {
@@ -675,7 +675,7 @@ window.CORE_EXPERIMENTS = {
         "NewsCLIPpings"
       ],
       "description": "Compare mean-squared error and contrastive objectives for modality bridging.",
-      "source": "Table 5, MBPT loss subtable",
+      "source": "Table 5(b)",
       "decimals": 2
     },
     {
@@ -719,7 +719,7 @@ window.CORE_EXPERIMENTS = {
         "NewsCLIPpings"
       ],
       "description": "Vary modality bridging pre-training volume across the settings named in the manuscript.",
-      "source": "Table 5, MBPT volume subtable",
+      "source": "Table 5(a)",
       "decimals": 2
     },
     {
@@ -741,7 +741,7 @@ window.CORE_EXPERIMENTS = {
           72.75
         ],
         [
-          "CPT-33k",
+          "CPT-29k",
           76.9,
           85.41,
           79.8,
@@ -763,7 +763,7 @@ window.CORE_EXPERIMENTS = {
         "NewsCLIPpings"
       ],
       "description": "Vary conflict-perception training volume. These labels denote the manuscript’s experimental training settings.",
-      "source": "Table 5, CPT volume subtable",
+      "source": "Table 5(c)",
       "decimals": 2
     }
   ]
