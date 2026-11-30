@@ -1,6 +1,8 @@
-# CORE++ project website
+# CORE++
 
 Research project page for **Conflict-Oriented Reasoning for General Multimodal Manipulation Detection and Beyond** and CAC+.
+
+Website: https://wuj1ing8.github.io/CORE/
 
 ## Website contents
 
